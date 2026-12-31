@@ -3,18 +3,60 @@
 ## Project Description
 This is a simple C++ terminal-based game in which the player moves around a 10×10 grid to reach the goal.
 
-## Game Symbols
-- `@` – Player
-- `G` – Goal
-- `.` – Empty space
+Game Symbols
+
+Symbol
+
+Meaning
+
+@
+
+Player
+
+G
+
+Goal
+
+#
+
+Static obstacle
+
+M
+
+Moving obstacle
+
+.
+
+Empty space
 
 ## Features
-- 10×10 grid using a 2D vector.
-- Player movement using W, A, S, D.
-- Boundary checking.
-- Terminal screen refresh after every move.
-- Move counter.
-- Winning condition when the player reaches the goal.
+Week 1 – Basic Game Development
+
+10×10 grid using a 2D vector.
+
+Player movement using W, A, S, D.
+
+Boundary checking.
+
+Terminal screen refresh after every turn.
+
+Move counter.
+
+Winning condition when the player reaches the goal.
+
+Week 2 – Obstacles, Collisions and Classes
+
+Created a Player class to manage player position and movement.
+
+Created an Obstacle class.
+
+Added 5 randomly generated static obstacles.
+
+Implemented collision detection.
+
+Added a 3-life system. Each collision costs one life.
+
+Game Over condition when all lives are lost.
 
 ## Controls
 | Key | Action |
