@@ -3,31 +3,15 @@
 ## Project Description
 This is a simple C++ terminal-based game in which the player moves around a 10×10 grid to reach the goal.
 
-Game Symbols
+## Game Symbols
 
-Symbol
-
-Meaning
-
-@
-
-Player
-
-G
-
-Goal
-
-#
-
-Static obstacle
-
-M
-
-Moving obstacle
-
-.
-
-Empty space
+| Symbol | Meaning |
+|:------:|---------|
+| `@` | Player |
+| `G` | Goal |
+| `#` | Static Obstacle |
+| `M` | Moving Obstacle |
+| `.` | Empty Space |
 
 ## Features
 Week 1 – Basic Game Development
